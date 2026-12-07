@@ -28,15 +28,111 @@
 
 #Nested loop ทดลองเอง
 
-for i in range(1, 4):
-    print("ครั้งที่", i,)
-    username = input("ป้อนชื่อผู้ใช้: ")
-    password = input("ป้อนรหัสผ่าน: ")
-    if username == "jack0644" and password == "123555":
-        print("Login successful")
-        for j in range(6):
-            print("รอบที่", j)
-        break
-else:
-    print("Login failed") 
+# for i in range(1, 4):
+#     print("ครั้งที่", i,)
+#     username = input("ป้อนชื่อผู้ใช้: ")
+#     password = input("ป้อนรหัสผ่าน: ")
+#     if username == "jack0644" and password == "123555":
+#         print("Login successful")
+#         for j in range(6):
+#             print("รอบที่", j)
+#         break
+# else:
+#     print("Login failed") 
     
+# jack = "jack0644"
+# print(jack[:3+1])
+  
+
+#ฟังชั่จัดการ string
+# name = "Jack0644"
+#print(name.upper())
+#print(name.lower())
+# print(name.startswith("Jack"))
+
+# name = input("ป้อนชื่อผู้ใช้: ")
+
+# if name.startswith("นาย"):
+#     print("คุณเป็นผู้ชาย")
+# elif name.startswith("นาง"):
+#     print("คุณเป็นผู้หญิง")    
+
+# month = input("ป้อนเดือน: ")
+# if month.endswith("คม"):
+#     print("เดือนนี้มี 31 วัน")
+# elif month.endswith("ยน"):
+#     print("เดือนนี้มี 30 วัน")    
+
+# text= "Hello World!"
+# #print(text.find("World"))  # Output: 6
+# print(text.count("l"))  # Output: 3
+# text = ""
+
+
+# List
+# products = ["apple", "banana", "orange", "grape"]
+# print(len(products))  # Output: 
+# print(products[0])  # Output: apple
+# print(products[-1])  # Output: grape
+# print(products[1:3])  # Output: ['banana', 'orange']
+# for product in products:
+#     print(product)
+
+# colors1 = ["แดง", "เขียว", "น้ำเงิน", "เหลือง"]
+# colors2 = list(("ม่วง", "ส้ม", "ชมพู"))
+
+# fullcolors = colors1 + colors2
+# print(fullcolors)  # Output: ['แดง', 'เขียว', 'น้ำเงิน', 'เหลือง', 'ม่วง', 'ส้ม', 'ชมพู']
+# colors1 = ["แดง", "เขียว", "น้ำเงิน", "เหลือง"]
+# print(colors1[2])
+
+#จัดการฟังชันกับ list
+# colors1 = ["แดง", "เขียว", "น้ำเงิน", "เหลือง"]
+# #colors1.append("ม่วง")
+# #colors1.extend(["ส้ม", "ชมพู"])
+# # colors1.insert(2, "ฟ้า")
+# # colors1.insert(3, "แดง")
+# # #print(colors1.count("แดง"))  # Output: 2
+# # print(colors1)
+# colors1.sort()
+# print(colors1)  # Output: ['แดง', 'เขียว', 'น้ำเงิน', 'เหลือง', 'ส้ม', 'ชมพู']
+
+# #tuple
+# my_tuple = (1, 2, 3, 4, 5)
+# print(my_tuple)
+
+#set
+#my_set = {1, 2, 3, 4, 5}
+# animals = {"cat", "dog", "bird", "fish"}
+# for item in animals:
+#     print(item)
+
+#dictionary
+# my_dict = {
+#     "name": "Jack",
+#     "age": 31,
+#     "city": "pisanulok"
+# }
+# for key, value in my_dict.items():
+#     print(key, ":", value)
+
+# colors = {
+#     "red": "แดง",
+#     "green": "เขียว",
+#     "blue": "น้ำเงิน"
+# }
+# print(colors["red"])  # Output: แดง
+# print(colors.keys())  # Output: dict_keys(['red', 'green', 'blue'])
+# print(colors.values())  # Output: dict_values(['แดง', 'เขียว', 'น้ำเงิน'])
+
+# for key, value in colors.items():
+#     print(key, ":", value)  # Output: red: แดง, green: เขียว, blue: น้ำเงิน
+
+#identity operator
+color1 = ["แดง", "เขียว", "น้ำเงิน"]
+color2 = ["แดง", "เขียว", "น้ำเงิน"]
+data = color1
+print(color1 is data)  # Output: True
+print(color1 is  color2)  # Output: False
+print(color1 is not data)  # Output: False
+print(color1 is not  color2)  # Output: True
