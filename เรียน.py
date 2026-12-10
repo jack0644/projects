@@ -136,3 +136,4 @@ print(color1 is data)  # Output: True
 print(color1 is  color2)  # Output: False
 print(color1 is not data)  # Output: False
 print(color1 is not  color2)  # Output: True
+print(color1)
