@@ -129,11 +129,31 @@
 #     print(key, ":", value)  # Output: red: แดง, green: เขียว, blue: น้ำเงิน
 
 #identity operator
-color1 = ["แดง", "เขียว", "น้ำเงิน"]
-color2 = ["แดง", "เขียว", "น้ำเงิน"]
-data = color1
-print(color1 is data)  # Output: True
-print(color1 is  color2)  # Output: False
-print(color1 is not data)  # Output: False
-print(color1 is not  color2)  # Output: True
-print(color1)
+# color1 = ["แดง", "เขียว", "น้ำเงิน"]
+# color2 = ["แดง", "เขียว", "น้ำเงิน"]
+# data = color1
+# print(color1 is data)  # Output: True
+# print(color1 is  color2)  # Output: False
+# print(color1 is not data)  # Output: False
+# print(color1 is not  color2)  # Output: True
+# print(color1)
+
+#ฟังก์ชั่น (FUNction)
+
+# def sayhello(username,age):
+#     print('สวัสดีครับ',username)
+#     print("ปีนี้คุณมีอายุ",age,'ปี')
+
+# def showTable(num):
+#     print(f"_____แม่ {num}_______")
+#     for i in range(1,13):
+#         print(f"{num} x {i} = {num*i}")
+
+# #เรียกใช้
+# sayhello("แจ็ค",31)
+# sayhello("jack0644",30)
+# showTable (int(input("ป้อนแม่สูตรคูณ")))   
+
+
+# #ฟังก์ขันแบบมีพารามิเตอร์
+
