@@ -155,5 +155,88 @@
 # showTable (int(input("ป้อนแม่สูตรคูณ")))   
 
 
-# #ฟังก์ขันแบบมีพารามิเตอร์
+# # #ฟังก์ขันแบบมีพารามิเตอร์
+# #ข้อมลูแบบลำดับ *args
+# #ข้อมลูแบบกำหนดชื่อ **kwargs
+# def saveEmployee(*args): #tuple
+#     print(f"ชื่อพนักงาน {args[0]} ,แผนก {args[1]}")
+#     print(f"เงินเดือน {args[2]} บาท")
+#     print(f"ที่อยู่ {args[3]}")
+#     print("--------------")
 
+
+# #เรียกใช้
+# saveEmployee("jack" , "it",500,"32/1")
+
+#ฟังก์ชั่นแบบมีค่าส่งกลับ
+
+# def getcapital():
+#     return "พิษณุโลก"
+
+# mydata = getcapital()
+# print("เมืองหลวงของฉัน ",mydata)
+
+#ฟังก์ชั่นแบบรับและส่งค่า
+
+# def checkNumber(number):
+#     if number % 2 == 0:
+#         return "เลขคู่"
+#     else:
+#         return "เลขคี่"
+
+# def summation(*data):
+#     total=0
+#     for item in data:
+#         total+=item
+#     return total
+# print(summation(15,20))
+# print(summation(10,20,30))    
+
+
+# # result = checkNumber(10)    
+# # print("ผลลัพธ์ = ",result)
+
+#lambda
+# def power(base,n):
+#     return base**n
+# result = power(2,3)
+# print("ผลลัพธ์ = ",result)
+
+
+# result = lambda base,n : base**n
+# print("ผลลัพธ์ = ",result(2,3))
+
+#ขอบเขตตัวแปร
+
+# balance=1000
+
+# def displaybalance():
+#     print("ยอดเงินคงเหลือในบัญชี ",balance,"บาท")
+
+# def deposit(value):
+#     global balance
+#     money=value
+#     if(money<=0):
+#         print("ไม่สามารถฝากเงินได้")
+#         return
+#     print("ฝากเงินจำนวน",money, "บาท")
+#     balance+=money
+
+
+# def withdraw(valua):
+#     global balance    
+#     amount=valua
+#     if amount<=0 or amount>balance:
+#         print('ไม่สามารถถอนเงินได้')
+#         return
+    
+#     print("ถอนเงิน ",amount, "บาท") 
+#     balance-=amount   
+
+
+# displaybalance()
+# deposit(int(input ("ใส่ยอดเงินที่ต้องการฝาก")))
+# withdraw(int(input("ใส่ยอดเงินที่ต้องการถอน")))
+# displaybalance()
+
+#Exception
