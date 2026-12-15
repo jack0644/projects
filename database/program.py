@@ -11,3 +11,8 @@
 # from calculator import multiply,add as pl
 # print(multiply(55000,2))
 # print(pl(25,2))
+from database import *
+# print(name)
+# insert()
+# delete()
+# update()
