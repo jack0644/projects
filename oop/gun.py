@@ -1,6 +1,6 @@
 #gun
 class Gun:
-    def setup(self,name,ammo):
+    def __init__(self,name,ammo):
         self.name = name
         self.ammo = ammo
         self.heat = 0
@@ -19,26 +19,18 @@ class Gun:
         print(f"{self.name}รีโหลดแล้ว{self.ammo}")
       
       
-Gun1 = Gun()
-Gun1.setup("p50",3)
-Gun1.shoot()
-Gun1.shoot()
-Gun1.shoot()
-Gun1.reload(15)
+gun1 = Gun("p50",3)
+gun1.shoot()
+gun1.shoot()
+gun1.shoot()
+gun1.shoot()
+gun1.reload(3)
 
 
-# Gun1 = Gun()
-# Gun1.setup("p50", 12)
+gun2 = Gun("ak47",30)
+# สั่งวนลูปยิง 5 ครั้ง
+for i in range(60):
+    gun2.shoot()
 
-# # สั่งวนลูปยิง 5 ครั้ง
-# for i in range(6):
-#     Gun1.shoot()
-
-
-# gun2 = Gun()
-# gun2.setup("ak47",3)
-# gun2.shoot()
-# gun2.shoot()
-# gun2.shoot()
 
 
