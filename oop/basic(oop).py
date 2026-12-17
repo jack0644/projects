@@ -20,22 +20,78 @@
 
 #สร้าง constructor
 
+# class Employee:
+
+#     def __init__(self,name,salary):
+#         self._name = name
+#         self.__salary = salary
+#     def showdata(self):  
+#         print(f"ชื่อพนักงาน = {self._name}")
+#         print(f"เงินเดีอน = {self.__salary}")
+
+
+# #สร้างวัตถุ
+# obj1 = Employee("แจ็ค",1500)
+# obj1.__salary = 5000
+# obj1.showdata()
+
+# obj2 = Employee("เจน",500)
+# obj2.showdata()
+
+# obj3 = Employee("น้อง",1000)
+# obj3.showdata()
+
+# print(isinstance(obj1,Employee))
+# print(dir(obj1.__))
+
+#Encapsuation)
+#Access Modifier
+
+#Setter, Getter Method
 class Employee:
 
-    def __init__(self,name,salary):
-        self.name = name
-        self.salary = salary
-    def showdata(self):  
-        print(f"ชื่อพนักงาน = {self.name}")
-        print(f"เงินเดีอน = {self.salary}")
+    def __init__(self,name,salary,department):
+        self.__name = name
+        self.__salary = salary
+        self.__department = department
 
+    def showdata(self):  
+        print(f"ชื่อพนักงาน = {self.__name}")
+        print(f"เงินเดีอน = {self.__salary}")
+        print(f"ตำแหน่ง = {self.__department}")
+
+    def setName(self,newname):
+        self.__name = newname
+
+    def setsalary(self,newsalary):
+        self.__salary = newsalary
+
+    def setdepartment(self,newdepartment):
+        self.__department = newdepartment    
+
+    def getName(self):
+        return self.__name
+    
+    def getsalary(self):
+        return self.__salary 
+         
+    def getdepartment(self):
+        return self.__department
+    
 
 #สร้างวัตถุ
-obj1 = Employee("แจ็ค",1500)
+obj1 = Employee("แจ็ค",1500,"คนขับรถ")
+obj1.setName("่jack0644") 
+obj1.setsalary(7000)
+obj1.setdepartment("it")
 obj1.showdata()
 
-obj2 = Employee("เจน",500)
-obj2.showdata()
+# print(f"ชื่อพนักงาน = {obj1.getName()}")
+# print(f"เงินเดื่อน = {obj1.getsalary()}")
+print(f"ตำแหน่ง = {obj1.getdepartment()}")
 
-obj3 = Employee("น้อง",1000)
-obj3.showdata()
+# obj2 = Employee("เจน",500)
+# obj2.showdata()
+
+# obj3 = Employee("น้อง",1000)
+# obj3.showdata()
