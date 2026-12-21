@@ -32,40 +32,47 @@ class Accounting(Employee):
 
     def showdata(self):  
             print(f"อายุ = {self.__age}")   
+            print("------------------------------------")
+
 
 class Programmer(Employee):
     __departmentName = "แผนกพัฒนาระบบ"
     def __init__(self,name,salary,exe,skill):
         super().__init__(name,salary,self.__departmentName)
+        super().showdata()
         self.__skill = skill  
         self.__exe = exe
 
     def showdata(self):  
-            print(f"ประสบการ = {self.__exe}")   
+            print(f"ประสบการ = {self.__exe} ปี")   
             print(f"ความสามารถ = {self.__skill}")
+            print("------------------------------------")
 
 class Sale(Employee):    
     __departmentName = "ฝ่ายขาย"
     def __init__(self,name,salary,area):
         super().__init__(name,salary,self.__departmentName)
+        super().showdata()
         self.__area = area
 
     def showdata(self):  
             print(f"พื่้นที่ขาย = {self.__area}")   
+            print("------------------------------------")
 
 
-
-# เรียกใช้งาน
+#เรียกใช้งาน
 account = Accounting("แจ็ค",10000,31)
 account.showdata()
 
 programmer = Programmer("jack",15000,3,"พัฒนาระบบOS")
-
+programmer.showdata()
 
 sale = Sale("kafiw",12500,"จอมทอง")
+sale.showdata()
 
-
-
+# print(account)
+# print(programmer)
+# print(sale)
 
 
 
