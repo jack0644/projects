@@ -70,9 +70,9 @@ programmer.showdata()
 sale = Sale("kafiw",12500,"จอมทอง")
 sale.showdata()
 
-# print(account)
-# print(programmer)
-# print(sale)
+print(account)
+print(programmer)
+print(sale)
 
 
 
