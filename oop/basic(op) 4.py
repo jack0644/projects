@@ -9,6 +9,7 @@ class Employee:
         self.__salary = salary
         self.__department = department
 
+    
     def showdata(self):  
         print(f"ชื่อพนักงาน = {self.__name}")
         print(f"เงินเดีอน = {self.__salary}")
@@ -17,6 +18,10 @@ class Employee:
 #รายได้ต่อปี
     def _getincomm(self):
         return self.__salary *12
+
+    def _getincomm(self,bonus = 0):
+
+            return (self.__salary *12) + bonus
 
     def __str__(self):
         return (f"ชื่อพนักงาน = {self.__name} , เงินเดือน = {self.__salary} , ตำแหน่ง = {self.__department} , รายได้ต่อปี = {self.__salary *12}")
@@ -30,8 +35,12 @@ class Accounting(Employee):
         super().showdata()
         self.__age = age
 
+    def __str__(self):
+         return super().__str__() 
+
     def showdata(self):  
-            print(f"อายุ = {self.__age}")   
+            print(f"อายุ = {self.__age}") 
+            print(f"รายได้ต่อปี = {self._getincomm()}")
             print("------------------------------------")
 
 
@@ -63,6 +72,9 @@ class Sale(Employee):
 #เรียกใช้งาน
 account = Accounting("แจ็ค",10000,31)
 account.showdata()
+print(f"รายได้+bonus = { account._getincomm(500)}")
+
+
 
 programmer = Programmer("jack",15000,3,"พัฒนาระบบOS")
 programmer.showdata()
@@ -70,9 +82,9 @@ programmer.showdata()
 sale = Sale("kafiw",12500,"จอมทอง")
 sale.showdata()
 
-print(account)
-print(programmer)
-print(sale)
+# print(account)
+# print(programmer)
+# print(sale)
 
 
 
