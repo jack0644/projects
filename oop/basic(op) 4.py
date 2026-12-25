@@ -34,6 +34,7 @@ class Accounting(Employee):
             print(f"อายุ = {self.__age}")   
             print("------------------------------------")
 
+    
 
 class Programmer(Employee):
     __departmentName = "แผนกพัฒนาระบบ"
