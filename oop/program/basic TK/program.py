@@ -15,10 +15,8 @@ from tkinter import *
 root = Tk()
 root.title("MY GUI")
 
-#หน้าจอที่2
-myjack = Tk()
-myjack.lift("รายงานการทำงาน")
-myjack.geometry("300x320")
+
+
 #ใส่ข้อความในหน้าจอ
 mylabel1 = Label(root,text="hello wrld",fg="red",font=50,bg="yellow").pack()
 
@@ -32,8 +30,17 @@ def showMessage():
     messge=txt.get()    
     Label(root,text=messge,fg="red",font=50,bg= "black").pack()
 
+#หน้าจอที่2
+def openWindow():
+    myjack = Tk()
+    myjack.title("รายงานการทำงาน")
+    myjack.geometry("300x320")
+
+
+
 # #ใส่ปุ่ม
 btn = Button(root,text="บันทึก",fg="white",bg="red",command=showMessage).pack()
+btn = Button(root,text="รายงาน",fg="white",bg="black",command=openWindow).pack()
 btn = Button(root,text="ยกเลิก",fg="white",bg="black",command=root.destroy).pack()
 
 
