@@ -1,3 +1,5 @@
-2026/12/30-14:53:16.723 32b8 Recovering log #28
-2026/12/30-14:53:16.776 32b8 Delete type=0 #28
-2026/12/30-14:53:16.776 32b8 Delete type=3 #27
+2026/12/30-15:36:49.156 7eac Recovering log #49
+2026/12/30-15:36:49.156 7eac Level-0 table #51: started
+2026/12/30-15:36:49.179 7eac Level-0 table #51: 162 bytes OK
+2026/12/30-15:36:49.232 7eac Delete type=0 #49
+2026/12/30-15:36:49.232 7eac Delete type=3 #47

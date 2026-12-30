@@ -51,3 +51,36 @@
 2026-12-30 07:31:53.684: [INFO] BookmarkModelLoaded, ids_reassigned: 0
 2026-12-30 07:31:53.684: [INFO] BookmarksLoadDropped droppedNodes=0
 2026-12-30 07:31:53.684: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-30 08:33:50.220: [INFO] CurrentProfilePath: c:\Users\jack0\Documents\project jackpc\projects\oop\program\basic TK\browser_profile\Default
+2026-12-30 08:33:50.220: [INFO] Profiles total count: 1
+2026-12-30 08:33:50.220: [INFO] Profile: name=ส่วนบุคคล path=c:\Users\jack0\Documents\project jackpc\projects\oop\program\basic TK\browser_profile\Default lastActive=2026-12-30T07:53:17.033Z
+2026-12-30 08:33:50.220: [INFO] LastUsedProfileDir: c:\Users\jack0\Documents\project jackpc\projects\oop\program\basic TK\browser_profile\Default
+2026-12-30 08:33:50.220: [INFO] MostRecentlyActiveProfile: name=ส่วนบุคคล path=c:\Users\jack0\Documents\project jackpc\projects\oop\program\basic TK\browser_profile\Default lastActive=2026-12-30T07:53:17.033Z
+2026-12-30 08:33:50.220: [INFO] VisibilityChanged: 0
+2026-12-30 08:33:50.286: [INFO] OnDoneLoading sync enabled: 0
+2026-12-30 08:33:50.286: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-30 08:33:50.286: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-30 08:33:50.286: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-30 08:34:02.392: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-30 08:34:24.104: [INFO] CurrentProfilePath: c:\Users\jack0\Documents\project jackpc\projects\oop\program\basic TK\browser_profile\Default
+2026-12-30 08:34:24.104: [INFO] Profiles total count: 1
+2026-12-30 08:34:24.104: [INFO] Profile: name=ส่วนบุคคล path=c:\Users\jack0\Documents\project jackpc\projects\oop\program\basic TK\browser_profile\Default lastActive=2026-12-30T08:33:50.263Z
+2026-12-30 08:34:24.104: [INFO] LastUsedProfileDir: c:\Users\jack0\Documents\project jackpc\projects\oop\program\basic TK\browser_profile\Default
+2026-12-30 08:34:24.104: [INFO] MostRecentlyActiveProfile: name=ส่วนบุคคล path=c:\Users\jack0\Documents\project jackpc\projects\oop\program\basic TK\browser_profile\Default lastActive=2026-12-30T08:33:50.263Z
+2026-12-30 08:34:24.104: [INFO] VisibilityChanged: 0
+2026-12-30 08:34:24.172: [INFO] OnDoneLoading sync enabled: 0
+2026-12-30 08:34:24.172: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-30 08:34:24.172: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-30 08:34:24.172: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-30 08:34:29.978: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-30 08:36:34.879: [INFO] CurrentProfilePath: c:\Users\jack0\Documents\project jackpc\projects\oop\program\basic TK\browser_profile\Default
+2026-12-30 08:36:34.879: [INFO] Profiles total count: 1
+2026-12-30 08:36:34.879: [INFO] Profile: name=ส่วนบุคคล path=c:\Users\jack0\Documents\project jackpc\projects\oop\program\basic TK\browser_profile\Default lastActive=2026-12-30T08:34:24.145Z
+2026-12-30 08:36:34.879: [INFO] LastUsedProfileDir: c:\Users\jack0\Documents\project jackpc\projects\oop\program\basic TK\browser_profile\Default
+2026-12-30 08:36:34.879: [INFO] MostRecentlyActiveProfile: name=ส่วนบุคคล path=c:\Users\jack0\Documents\project jackpc\projects\oop\program\basic TK\browser_profile\Default lastActive=2026-12-30T08:34:24.145Z
+2026-12-30 08:36:34.879: [INFO] VisibilityChanged: 0
+2026-12-30 08:36:34.956: [INFO] OnDoneLoading sync enabled: 0
+2026-12-30 08:36:34.956: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-30 08:36:34.956: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-30 08:36:34.956: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-30 08:36:46.484: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1

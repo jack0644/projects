@@ -63,7 +63,7 @@ class BrowserControllerApp(ctk.CTk):
     # 4. ปุ่มสั่งเปิดเบราว์เซอร์
     self.start_btn = ctk.CTkButton(
         self,
-        text="เปิดเบราว์เซอร์ & ดักดู Network",
+        text="เปิดเบราว์เซอร์",
         command=self.start_browser_thread,
         height=38,
     )
@@ -101,7 +101,7 @@ class BrowserControllerApp(ctk.CTk):
     self.after(
         0,
         lambda: self.start_btn.configure(
-            state="normal", text="เปิดเบราว์เซอร์ & ดักดู Network"
+            state="normal", text="เปิดเบราว์เซอร์"
         ),
     )
 
@@ -129,15 +129,30 @@ class BrowserControllerApp(ctk.CTk):
   def run_playwright(self, target_url, selected_browser, ext_dir):
     self.log(f"[*] กำลังเปิด {selected_browser} ไปที่: {target_url}")
 
-    # สร้างโฟลเดอร์เก็บโปรไฟล์เบราว์เซอร์ไว้ข้าง ๆ ไฟล์โปรแกรม
+    channel_map = {
+        "Microsoft Edge": "msedge",
+        "Google Chrome": "chrome",
+    }
+    channel = channel_map.get(selected_browser)
+    profile_name = channel or "chromium"
+
+    # แยกโฟลเดอร์เก็บโปรไฟล์ตามแต่ละเบราว์เซอร์ เพื่อไม่ให้ข้อมูลโปรไฟล์ชนกัน
     user_data_dir = os.path.join(
-        os.path.dirname(os.path.abspath(__file__)), "browser_profile"
+        os.path.dirname(os.path.abspath(__file__)),
+        "browser_profile",
+        profile_name,
     )
 
     # เตรียม Arguments สำหรับโหลด Extension
     launch_args = []
     if ext_dir:
       if os.path.isdir(ext_dir):
+        if selected_browser == "Google Chrome":
+          self.log(
+              "[!] หมายเหตุ: Google Chrome เวอร์ชันใหม่ (137+) บล็อกการโหลด"
+              " Extension ผ่าน --load-extension หาก Extension ไม่ทำงาน"
+              " แนะนำให้เปลี่ยนไปใช้ Playwright Chromium แทนครับ"
+          )
         launch_args.extend([
             f"--disable-extensions-except={ext_dir}",
             f"--load-extension={ext_dir}",
@@ -145,12 +160,6 @@ class BrowserControllerApp(ctk.CTk):
         self.log(f"[*] กำลังโหลด Extension จาก: {ext_dir}")
       else:
         self.log(f"[!] ไม่พบโฟลเดอร์ Extension: {ext_dir} (เปิดแบบไม่ใส่ Extension)")
-
-    channel_map = {
-        "Microsoft Edge": "msedge",
-        "Google Chrome": "chrome",
-    }
-    channel = channel_map.get(selected_browser)
 
     try:
       with sync_playwright() as p:
@@ -160,13 +169,10 @@ class BrowserControllerApp(ctk.CTk):
             headless=False,
             chromium_sandbox=True,
             args=launch_args or None,
+            ignore_default_args=["--disable-extensions"]
+            if launch_args
+            else None,
         )
-
-        def handle_request(request):
-          if request.resource_type in ["xhr", "fetch", "document"]:
-            self.log(f"[REQ] {request.method} -> {request.url[:70]}")
-
-        context.on("request", handle_request)
 
         page = context.pages[0] if context.pages else context.new_page()
         page.goto(target_url)
